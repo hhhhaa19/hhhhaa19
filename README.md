@@ -1,6 +1,6 @@
 ## Hi, I'm Jintao Wang 👋
 
-MS Computer Science student at **Northwestern University** (expected March 2028) and research assistant in the [**MAGICS Lab**](https://magics.cs.northwestern.edu/) ([@MAGICS-LAB](https://github.com/MAGICS-LAB)), working on **inference optimization and on-device model deployment**: CUDA kernels, PyTorch custom ops, and TensorRT on Jetson.
+MS Computer Science student at **Northwestern University** (expected March 2028) and a member of the [**MAGICS Lab**](https://magics.cs.northwestern.edu/) ([@MAGICS-LAB](https://github.com/MAGICS-LAB)), working on **inference optimization and on-device model deployment**: CUDA kernels, PyTorch custom ops, and TensorRT on Jetson.
 
 🔍 Seeking **Summer 2027** internships in AI infrastructure, inference optimization, robotics / edge deployment, and backend systems.
 
